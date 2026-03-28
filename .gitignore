@@ -1,0 +1,43 @@
+# ── Stata binary data files ──────────────────────────────────────────────────
+*.dta
+*.dta.bak
+
+# ── Stata logs, graphs, temp files ───────────────────────────────────────────
+*.log
+*.smcl
+*.gph
+*.stswp
+~*.stswp
+
+# ── Raw data archives (downloaded zip/tar files) ──────────────────────────────
+*.zip
+*.tar.gz
+
+# ── Generated data folders (inputs, intermediates, outputs) ──────────────────
+# These are large and are either downloaded or produced by running the code;
+# they do not belong in version control.
+Folder_structures/
+
+# ── Diagnostic / auto-generated CSV reports ───────────────────────────────────
+missing_input_filenames_by_wave.csv
+missing_input_files_report.csv
+*_wave_replace_summary.csv
+*_wave_unresolved_tokens.csv
+
+# ── Backups and local data caches ─────────────────────────────────────────────
+Backups/
+Data/
+Data.zip
+Reproduction_new.zip
+Reproduction_v2.zip
+
+# ── Claude Code workspace files ───────────────────────────────────────────────
+.claude/
+
+# ── AI/Codex-generated diagnostic scripts (not part of clean codebase) ────────
+_codex_*.do
+_codex_*.log
+
+# ── Windows artifacts ─────────────────────────────────────────────────────────
+Thumbs.db
+desktop.ini
